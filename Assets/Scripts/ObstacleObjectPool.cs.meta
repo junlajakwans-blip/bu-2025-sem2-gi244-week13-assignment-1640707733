@@ -1,2 +1,14 @@
 fileFormatVersion: 2
 guid: 0ea0de11d4fe47246812b5037d39d6e6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - obstacleBarrelPrefab: {fileID: 1691496851387953037, guid: d560de30436552840afd31c6a5a5cce6, type: 3}
+  - obstacleBarrierPrefab: {fileID: 151096, guid: 0618b485f47e01940b2aca1e7ba333a7, type: 3}
+  - obstacleStoneWallPrefab: {fileID: 1574251093279545299, guid: 26e6ef0383fa6ef4886e3760cd8d18b9, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
